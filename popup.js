@@ -17,9 +17,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Send speed to active tab
+  // Send speed to active tab and save it globally
   function setSpeed(speed) {
     updateUI(speed);
+    chrome.storage.local.set({ globalSpeed: parseFloat(speed) });
     chrome.tabs.query({active: true, currentWindow: true}, (tabs) => {
       if (tabs[0]) {
         chrome.tabs.sendMessage(tabs[0].id, { action: 'setSpeed', speed: speed }, (response) => {
@@ -44,12 +45,26 @@ document.addEventListener('DOMContentLoaded', () => {
     setSpeed(e.target.value);
   });
 
-  // Try to get actual speed from active tab if it's already running
+  // Load initial state: try to get actual speed from active tab first
   chrome.tabs.query({active: true, currentWindow: true}, (tabs) => {
     if (tabs[0]) {
       chrome.tabs.sendMessage(tabs[0].id, { action: 'getSpeed' }, (response) => {
         if (!chrome.runtime.lastError && response && response.speed) {
           updateUI(response.speed);
+        } else {
+          // Fallback to global storage if we can't communicate with the tab
+          chrome.storage.local.get(['globalSpeed'], (result) => {
+            if (result.globalSpeed) {
+              updateUI(result.globalSpeed);
+            }
+          });
+        }
+      });
+    } else {
+      // Fallback if no active tab
+      chrome.storage.local.get(['globalSpeed'], (result) => {
+        if (result.globalSpeed) {
+          updateUI(result.globalSpeed);
         }
       });
     }
