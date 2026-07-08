@@ -30,7 +30,7 @@ But you can easily install it in 30 seconds using Chrome's built-in Developer Mo
 
 Since this is distributed directly via GitHub, you'll need to load it manually in Chrome:
 
-1. **Download** this repository to your local machine (download the `.zip` from the **Releases** page on the right, or click "Code" > "Download ZIP" and extract it).
+1. **Download** the latest `.zip` file from the [Releases](https://github.com/silent-killer07/Universal-Video-Speed-Controller/releases) page and extract it to a folder on your computer.
 2. Open Google Chrome and navigate to `chrome://extensions/`.
 3. Toggle **Developer mode** ON (in the top right corner of the page).
 4. Click the **Load unpacked** button (top left).
