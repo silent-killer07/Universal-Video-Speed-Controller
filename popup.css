@@ -1,0 +1,136 @@
+:root {
+  --bg: #111827;
+  --panel: #1f2937;
+  --text: #f9fafb;
+  --text-muted: #9ca3af;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --accent: #10b981;
+}
+
+body {
+  width: 280px;
+  margin: 0;
+  padding: 16px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.header {
+  text-align: center;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 12px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.icon-container {
+  display: flex;
+  justify-content: center;
+  margin-top: -4px;
+  margin-bottom: -4px;
+}
+
+.popup-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.speed-display {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.speed-display .x {
+  font-size: 24px;
+  margin-left: 2px;
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.preset-btn {
+  background-color: var(--panel);
+  color: var(--text);
+  border: 1px solid #374151;
+  border-radius: 6px;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.preset-btn:hover {
+  background-color: #374151;
+}
+
+.preset-btn.active {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.slider-container {
+  margin-top: 8px;
+}
+
+input[type=range] {
+  width: 100%;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.shortcuts {
+  margin-top: 8px;
+  background: var(--panel);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.shortcuts p {
+  margin: 0 0 8px 0;
+  color: var(--text);
+}
+
+.shortcuts ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.shortcuts li {
+  margin-bottom: 4px;
+}
+
+code {
+  background: #374151;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--text);
+  font-weight: bold;
+}

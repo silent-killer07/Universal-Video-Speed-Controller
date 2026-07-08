@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Universal Video Speed Controller",
+  "version": "1.0",
+  "description": "Watch any HTML5 video at 2.5x, 3x, or custom speeds.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "*://*.pw.live/*",
+    "*://*.physicswallah.live/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "all_frames": true,
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

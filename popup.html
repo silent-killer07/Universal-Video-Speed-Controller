@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Universal Video Speed Controller</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">Speed Controller</div>
+    </div>
+    
+    <div class="icon-container">
+      <img src="icons/icon128.png" class="popup-icon" alt="icon">
+    </div>
+    
+    <div class="speed-display">
+      <span id="speedValue">1.00</span><span class="x">x</span>
+    </div>
+
+    <div class="presets">
+      <button class="preset-btn" data-speed="1">1x</button>
+      <button class="preset-btn" data-speed="1.5">1.5x</button>
+      <button class="preset-btn" data-speed="2">2x</button>
+      <button class="preset-btn" data-speed="2.5">2.5x</button>
+      <button class="preset-btn" data-speed="3">3x</button>
+      <button class="preset-btn" data-speed="4">4x</button>
+    </div>
+
+    <div class="slider-container">
+      <input type="range" id="speedSlider" min="0.25" max="16" step="0.25" value="1">
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
