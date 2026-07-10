@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - given-names: "Divya"
+    family-names: "Jaiswal"
+    orcid: "https://orcid.org/0009-0009-6531-6747"
+title: "Universal Video Speed Controller"
+version: 1.0
+date-released: 2026-07-10
+url: "https://github.com/silent-killer07/Universal-Video-Speed-Controller"
+repository-code: "https://github.com/silent-killer07/Universal-Video-Speed-Controller"
+abstract: >-
+  A lightweight, ultra-powerful Chrome extension to control the playback speed of ANY HTML5 video (up to 16x).
+  It bypasses strict DRM players, preserves audio pitch, and features a premium UI with zero memory footprint.
+license: "MIT"
